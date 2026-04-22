@@ -1,9 +1,9 @@
 // app/(public)/page.tsx
 import React from 'react';
-import { ProductCarousel } from '@/feature/carousel-product/ProductCarousel';
-import { BannerCarousel } from '@/components/banner/BannerCarousel';
-import bannersData from '@/data/banners.json';
-import { BannersData } from '@/interfaces/banners';
+import { ProductCarousel } from '@/modulos/catalogo/feature/carousel-product/ProductCarousel';
+import { BannerCarousel } from '@/modulos/catalogo/componentes/BannerCarousel';
+import bannersData from '@/shared/data/banners.json';
+import { BannersData } from '@/modulos/catalogo/interfaces/banners';
 
 export default function HomePage() {
   const data = bannersData as BannersData;

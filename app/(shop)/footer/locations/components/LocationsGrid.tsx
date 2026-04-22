@@ -1,6 +1,6 @@
 import { LocationCard } from "../feature/LocationCard";
 import { DistrictFilter } from "../feature/DistrictFilter";
-import { Location } from "@/interfaces/footer/premises/premises";
+import { Location } from "@/modulos/footer/interfaces/premises/premises";
 
 interface LocationsGridProps {
   locations: Location[];

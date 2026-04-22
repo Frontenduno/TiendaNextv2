@@ -1,9 +1,9 @@
 'use client';
 
 import React from 'react';
-import { HowToBuyData, PurchaseStep } from '@/interfaces/footer/customer-service/tutorials';
-import tutorialsDataJson from '@/data/footer/customer-service/tutorials.json';
-import { HeroBanner } from '@/components/shared/HeroBanner';
+import { HowToBuyData, PurchaseStep } from '@/modulos/footer/interfaces/customer-service/tutorials';
+import tutorialsDataJson from '@/modulos/footer/data/customer-service/tutorials.json';
+import { HeroBanner } from '@/shared/ui/HeroBanner';
 
 const data = tutorialsDataJson as HowToBuyData;
 

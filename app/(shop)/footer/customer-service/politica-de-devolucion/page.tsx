@@ -1,11 +1,11 @@
 "use client";
 
 import { useState, useCallback, useMemo } from "react";
-import returnsDataJson from "@/data/footer/customer-service/returns.json";
-import { ReturnsData } from "@/interfaces/footer/customer-service/returns";
-import { ImportantNotes, RefreshIcon } from "../components";
+import returnsDataJson from "@/modulos/footer/data/customer-service/returns.json";
+import { ReturnsData } from "@/modulos/footer/interfaces/customer-service/returns";
+import { ImportantNotes, RefreshIcon } from "@/modulos/footer/components/customer-service";
 import { AccordionSection } from "./components/AccordionSection";
-import { HeroBanner } from "@/components/shared/HeroBanner";
+import { HeroBanner } from "@/shared/ui/HeroBanner";
 
 const returnsData = returnsDataJson as ReturnsData;
 

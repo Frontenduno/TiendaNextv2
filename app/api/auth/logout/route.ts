@@ -1,6 +1,6 @@
 // app/api/auth/logout/route.ts
 import { NextResponse } from 'next/server';
-import { LogoutResponse, ErrorResponse } from '@/interfaces/auth';
+import { LogoutResponse, ErrorResponse } from '@/modulos/autenticacion/interfaces/auth';
 
 export async function POST() {
   try {

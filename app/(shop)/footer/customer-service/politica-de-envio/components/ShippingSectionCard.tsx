@@ -1,6 +1,6 @@
 import React from 'react';
-import { ShippingSection } from '@/interfaces/footer/customer-service/shipping';
-import { getIcon, CheckCircleIcon } from '../../components/Icons';
+import { ShippingSection } from '@/modulos/footer/interfaces/customer-service/shipping';
+import { getIcon, CheckCircleIcon } from '@/modulos/footer/components/customer-service/Icons';
 
 interface ShippingSectionCardProps {
   section: ShippingSection;

@@ -1,8 +1,8 @@
 'use client';
 
 import React from 'react';
-import { FAQItem } from '@/interfaces/footer/customer-service/faq';
-import { ChevronDownIcon } from '../../components/Icons';
+import { FAQItem } from '@/modulos/footer/interfaces/customer-service/faq';
+import { ChevronDownIcon } from '@/modulos/footer/components/customer-service/Icons';
 
 interface FAQAccordionProps {
   item: FAQItem;

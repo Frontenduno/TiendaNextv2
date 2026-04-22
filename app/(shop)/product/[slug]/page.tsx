@@ -1,8 +1,8 @@
 // app/(public)/product/[slug]/page.tsx
 import React from 'react';
-import { ProductDetailPage } from '@/components/product/ProductDetailPage';
-import productosData from '@/data/products.json';
-import { Producto, ProductosDataJson } from '@/interfaces/products';
+import { ProductDetailPage } from '@/modulos/catalogo/componentes/ProductDetailPage';
+import productosData from '@/shared/data/products.json';
+import { Producto, ProductosDataJson } from '@/modulos/catalogo/interfaces/products';
 
 interface ProductPageProps {
   params: Promise<{

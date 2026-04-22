@@ -1,8 +1,8 @@
 // app/api/auth/me/route.ts
 import { NextRequest, NextResponse } from 'next/server';
-import usersData from '@/data/user.json';
-import { decodeToken } from '@/lib/auth';
-import { MeResponse, ErrorResponse } from '@/interfaces/auth';
+import usersData from '@/shared/data/user.json';
+import { decodeToken } from '@/modulos/autenticacion/lib/auth';
+import { MeResponse, ErrorResponse } from '@/modulos/autenticacion/interfaces/auth';
 
 export async function GET(request: NextRequest) {
   try {
@@ -23,7 +23,7 @@ export async function GET(request: NextRequest) {
 
     const usuario = usersData.usuarios.find(
       (u) => u.idUsuario === decoded.id
-    );
+    ) as any;
 
     if (!usuario) {
       const error: ErrorResponse = { error: 'Usuario no encontrado' };

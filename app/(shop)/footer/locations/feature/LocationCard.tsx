@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { MapPin, Clock, Phone } from "lucide-react";
-import { Location } from "@/interfaces/footer/premises/premises";
+import { Location } from "@/modulos/footer/interfaces/premises/premises";
 
 interface LocationCardProps {
   location: Location;

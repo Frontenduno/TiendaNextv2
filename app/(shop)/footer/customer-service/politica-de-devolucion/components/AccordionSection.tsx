@@ -1,8 +1,8 @@
 'use client';
 
 import React from 'react';
-import { ReturnSection } from '@/interfaces/footer/customer-service/returns';
-import { getIcon, ChevronDownIcon, ArrowRightIcon } from '../../components/Icons';
+import { ReturnSection } from '@/modulos/footer/interfaces/customer-service/returns';
+import { getIcon, ChevronDownIcon, ArrowRightIcon } from '@/modulos/footer/components/customer-service/Icons';
 
 interface AccordionSectionProps {
   section: ReturnSection;

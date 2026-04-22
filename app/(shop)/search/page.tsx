@@ -1,15 +1,17 @@
 "use client";
 
+import React, { Suspense } from "react";
+
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
-import productosData from "@/data/products.json";
-import { ProductosDataJson, Producto } from "@/interfaces/products";
-import { ProductCard } from "@/components/product/ProductCard";
-import { HeroBanner } from "@/components/shared/HeroBanner";
+import productosData from "@/shared/data/products.json";
+import { ProductosDataJson, Producto } from "@/modulos/catalogo/interfaces/products";
+import { ProductCard } from "@/modulos/catalogo/componentes/ProductCard";
+import { HeroBanner } from "@/shared/ui/HeroBanner";
 
 const ITEMS_PER_PAGE = 30;
 
-export default function ProductosPage() {
+function ProductosPageContent() {
   const searchParams = useSearchParams();
   const search = searchParams.get("search")?.toLowerCase() || "";
   const currentPage = Number(searchParams.get("page")) || 1;
@@ -83,5 +85,13 @@ export default function ProductosPage() {
         )}
       </div>
     </div>
+  );
+}
+
+export default function ProductosPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen flex items-center justify-center">Cargando...</div>}>
+      <ProductosPageContent />
+    </Suspense>
   );
 }

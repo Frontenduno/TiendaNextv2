@@ -1,11 +1,11 @@
 "use client";
 
 import { useState, useCallback, useMemo } from "react";
-import faqDataJson from "@/data/footer/customer-service/faq.json";
-import { FAQData } from "@/interfaces/footer/customer-service/faq";
-import { StickyNav, ClipboardListIcon } from "../components";
+import faqDataJson from "@/modulos/footer/data/customer-service/faq.json";
+import { FAQData } from "@/modulos/footer/interfaces/customer-service/faq";
+import { StickyNav, ClipboardListIcon } from "@/modulos/footer/components/customer-service";
 import { CategorySection } from "./components/CategorySection";
-import { HeroBanner } from "@/components/shared/HeroBanner";
+import { HeroBanner } from "@/shared/ui/HeroBanner";
 
 const faqData = faqDataJson as FAQData;
 

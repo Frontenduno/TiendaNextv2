@@ -5,14 +5,14 @@ import {
   GenderType, 
   GenderTab,
   SizeGuideData
-} from '@/interfaces/footer/customer-service/size-guide';
-import { StickyNav } from '../components';
+} from '@/modulos/footer/interfaces/customer-service/size-guide';
+import { StickyNav } from '@/modulos/footer/components/customer-service';
 import { 
   CategoryCard, 
   MeasurementTipCard 
-} from '../../../../components/zise-guide';
-import sizeGuideData from '@/data/footer/customer-service/size-guide.json';
-import { HeroBanner } from '@/components/shared/HeroBanner';
+} from '@/modulos/footer/components/size-guide';
+import sizeGuideData from '@/modulos/footer/data/customer-service/size-guide.json';
+import { HeroBanner } from '@/shared/ui/HeroBanner';
 
 // Cast the imported JSON to our type
 const data = sizeGuideData as SizeGuideData;

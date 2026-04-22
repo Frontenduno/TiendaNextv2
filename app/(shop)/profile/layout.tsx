@@ -3,9 +3,9 @@
 
 import { useEffect } from 'react';
 import { useRouter, usePathname } from 'next/navigation';
-import { useAuth } from '@/hooks/useAuth';
-import ProfileSidebar from './components/ProfileSidebar';
-import ProfileMobileNav from './components/ProfileMobileNav';
+import { useAuth } from '@/modulos/autenticacion/hooks/useAuth';
+import ProfileSidebar from '@/modulos/perfil/componentes/ProfileSidebar';
+import ProfileMobileNav from '@/modulos/perfil/componentes/ProfileMobileNav';
 
 const SECTIONS = {
   '/profile/datos-personales': 'Datos personales',

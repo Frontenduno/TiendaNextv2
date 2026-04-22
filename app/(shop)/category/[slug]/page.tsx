@@ -2,14 +2,14 @@
 import React from "react";
 import Link from "next/link";
 import { ChevronRight, ChevronLeft } from "lucide-react";
-import { ProductCard } from "@/components/product/ProductCard";
-import { CategoryFilters } from "@/components/category/CategoryFilters";
-import { MobileFilterSidebar } from "@/components/category/MobileFilterSidebar";
-import productsData from "@/data/products.json";
-import categoriesData from "@/data/categories.json";
-import { ProductosDataJson, Producto } from "@/interfaces/products";
-import { Categoria } from "@/interfaces/category";
-import { getPriceInfo } from "@/utils/pricing";
+import { ProductCard } from "@/modulos/catalogo/componentes/ProductCard";
+import { CategoryFilters } from "@/modulos/catalogo/componentes/CategoryFilters";
+import { MobileFilterSidebar } from "@/modulos/catalogo/componentes/MobileFilterSidebar";
+import productsData from "@/shared/data/products.json";
+import categoriesData from "@/shared/data/categories.json";
+import { ProductosDataJson, Producto } from "@/modulos/catalogo/interfaces/products";
+import { Categoria } from "@/modulos/catalogo/interfaces/category";
+import { getPriceInfo } from "@/modulos/catalogo/utils/pricing";
 
 interface CategoryPageProps {
   params: Promise<{ slug: string }>;

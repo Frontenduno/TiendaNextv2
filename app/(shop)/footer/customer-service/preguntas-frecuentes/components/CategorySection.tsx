@@ -1,9 +1,9 @@
 'use client';
 
 import React from 'react';
-import { FAQCategoryData } from '@/interfaces/footer/customer-service/faq';
+import { FAQCategoryData } from '@/modulos/footer/interfaces/customer-service/faq';
 import { FAQAccordion } from './FAQAccordion';
-import { getIcon } from '../../components/Icons';
+import { getIcon } from '@/modulos/footer/components/customer-service/Icons';
 
 interface CategorySectionProps {
   category: FAQCategoryData;

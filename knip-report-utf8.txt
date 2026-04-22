@@ -1,0 +1,105 @@
+﻿[93m[4mUnused dependencies[24m[39m (3)
+@tanstack/react-query        package.json:13:6
+react-intersection-observer  package.json:19:6
+slugify                      package.json:20:6
+[93m[4mUnlisted dependencies[24m[39m (1)
+postcss  postcss.config.mjs
+[93m[4mUnused exports[24m[39m (60)
+default                variable  app/components/shared/HeroBanner.tsx:62:16                                             
+errorMessages                    app/utils/validations/schemas.ts:8:14                                                  
+documentValidations              app/utils/validations/schemas.ts:31:14                                                 
+contactValidations               app/utils/validations/schemas.ts:53:14                                                 
+textValidations                  app/utils/validations/schemas.ts:67:14                                                 
+passwordValidations              app/utils/validations/schemas.ts:104:14                                                
+contactFormSchema                app/utils/validations/schemas.ts:169:14                                                
+userRegistrationScheÔÇª            app/utils/validations/schemas.ts:193:14                                                
+invoiceValidations               app/utils/validations/schemas.ts:312:14                                                
+getItemSavings         function  app/utils/pricing.ts:86:17                                                             
+isAuthenticated        function  app/lib/auth.ts:51:17                                                                  
+simulateAutoRegister   function  app/lib/auth.ts:57:17                                                                  
+genderColorMap                   app/interfaces/footer/customer-service/size-guide.ts:59:14                             
+HeroSection                      app/(shop)/footer/customer-service/components/index.ts:1:10                            
+SizeTable                        app/components/zise-guide/index.ts:2:21                                                
+default                variable  ÔÇª/footer/customer-service/politica-de-devolucion/components/AccordionSection.tsx:107:16
+default                variable  ÔÇªop)/footer/customer-service/politica-de-envio/components/ShippingSectionCard.tsx:56:16
+default                variable  ÔÇªhop)/footer/customer-service/preguntas-frecuentes/components/CategorySection.tsx:44:16
+HeroSection                      app/(shop)/footer/customer-service/components/HeroSection.tsx:21:14                    
+default                variable  app/(shop)/footer/customer-service/components/HeroSection.tsx:62:16                    
+default                variable  app/(shop)/footer/customer-service/components/ImportantNotes.tsx:45:16                 
+default                variable  app/(shop)/footer/customer-service/components/StickyNav.tsx:64:16                      
+SearchIcon                       app/(shop)/footer/customer-service/components/Icons.tsx:14:14                          
+XCircleIcon                      app/(shop)/footer/customer-service/components/Icons.tsx:33:14                          
+InfoIcon                         app/(shop)/footer/customer-service/components/Icons.tsx:39:14                          
+SadFaceIcon                      app/(shop)/footer/customer-service/components/Icons.tsx:45:14                          
+ClockIcon                        app/(shop)/footer/customer-service/components/Icons.tsx:52:14                          
+CalendarIcon                     app/(shop)/footer/customer-service/components/Icons.tsx:58:14                          
+PackageIcon                      app/(shop)/footer/customer-service/components/Icons.tsx:71:14                          
+CubeIcon                         app/(shop)/footer/customer-service/components/Icons.tsx:77:14                          
+MapIcon                          app/(shop)/footer/customer-service/components/Icons.tsx:84:14                          
+LocationIcon                     app/(shop)/footer/customer-service/components/Icons.tsx:90:14                          
+PhoneIcon                        app/(shop)/footer/customer-service/components/Icons.tsx:98:14                          
+MailIcon                         app/(shop)/footer/customer-service/components/Icons.tsx:104:14                         
+CurrencyIcon                     app/(shop)/footer/customer-service/components/Icons.tsx:111:14                         
+CreditCardIcon                   app/(shop)/footer/customer-service/components/Icons.tsx:117:14                         
+TagIcon                          app/(shop)/footer/customer-service/components/Icons.tsx:123:14                         
+UserIcon                         app/(shop)/footer/customer-service/components/Icons.tsx:143:14                         
+default                variable  app/(shop)/footer/customer-service/components/Icons.tsx:194:16                         
+ShirtIcon                        app/components/zise-guide/Icons.tsx:7:14                                               
+PantsIcon                        app/components/zise-guide/Icons.tsx:13:14                                              
+ShoeIcon                         app/components/zise-guide/Icons.tsx:19:14                                              
+DressIcon                        app/components/zise-guide/Icons.tsx:25:14                                              
+AccessoryIcon                    app/components/zise-guide/Icons.tsx:31:14                                              
+MaleIcon                         app/components/zise-guide/Icons.tsx:37:14                                              
+FemaleIcon                       app/components/zise-guide/Icons.tsx:43:14                                              
+UnisexIcon                       app/components/zise-guide/Icons.tsx:49:14                                              
+BoyIcon                          app/components/zise-guide/Icons.tsx:55:14                                              
+GirlIcon                         app/components/zise-guide/Icons.tsx:61:14                                              
+ChestIcon                        app/components/zise-guide/Icons.tsx:67:14                                              
+WaistIcon                        app/components/zise-guide/Icons.tsx:73:14                                              
+HipIcon                          app/components/zise-guide/Icons.tsx:79:14                                              
+LegIcon                          app/components/zise-guide/Icons.tsx:85:14                                              
+FootIcon                         app/components/zise-guide/Icons.tsx:91:14                                              
+getGenderIcon                    app/components/zise-guide/Icons.tsx:109:14                                             
+SizeTable                        app/components/zise-guide/SizeTable.tsx:11:14                                          
+CategoryCard                     app/components/zise-guide/CategoryCard.tsx:12:14                                       
+MeasurementTipCard               app/components/zise-guide/MeasurementTipCard.tsx:11:14                                 
+default                variable  ÔÇª/(shop)/footer/customer-service/preguntas-frecuentes/components/FAQAccordion.tsx:38:16
+getProductOptions                app/utils/productOptions.ts:12:14                                                      
+[93m[4mUnused exported types[24m[39m (25)
+HeroBannerProps            interface  app/components/shared/HeroBanner.tsx:4:18                 
+ContactFormData            type       app/utils/validations/schemas.ts:177:13                   
+UserRegistrationData       type       app/utils/validations/schemas.ts:223:13                   
+ProductCardProps           interface  app/components/product/ProductCard.tsx:20:18              
+CategoriasData             interface  app/interfaces/category.ts:8:18                           
+PriceInfo                  interface  app/utils/pricing.ts:5:18                                 
+CartPriceInfo              interface  app/utils/pricing.ts:13:18                                
+Carrito                    interface  app/interfaces/user.ts:15:18                              
+DetalleCarrito             interface  app/interfaces/user.ts:23:18                              
+GenderColorConfig          interface  app/interfaces/footer/customer-service/size-guide.ts:50:18
+AccordionSection           interface  app/(shop)/footer/legal/components/Accordion.tsx:5:18     
+DeliveryState              interface  app/interfaces/delivery.ts:5:18                           
+DeliveryOption             interface  app/interfaces/delivery.ts:11:18                          
+VoucherType                type       app/interfaces/Invoice.ts:9:13                            
+CompanySelectionMode       type       app/interfaces/Invoice.ts:12:13                           
+InvoiceValidationState     interface  app/interfaces/Invoice.ts:30:18                           
+InvoiceValidationErrors    interface  app/interfaces/Invoice.ts:36:18                           
+InvoiceTouchedFields       interface  app/interfaces/Invoice.ts:43:18                           
+PurchaseTermsSectionProps  interface  app/interfaces/Invoice.ts:50:18                           
+OrderData                  interface  app/interfaces/Invoice.ts:57:18                           
+CartItem                   interface  app/interfaces/Invoice.ts:69:18                           
+RegisterFormData           interface  app/interfaces/Invoice.ts:79:18                           
+CreateOrderResponse        interface  app/interfaces/Invoice.ts:89:18                           
+ValidateRucResponse        interface  app/interfaces/Invoice.ts:97:18                           
+ProductOptions             interface  app/utils/productOptions.ts:4:18                          
+[93m[4mDuplicate exports[24m[39m (11)
+HeroBanner|default           app/components/shared/HeroBanner.tsx                                                     
+AccordionSection|default     app/(shop)/footer/customer-service/politica-de-devolucion/components/AccordionSection.tsx
+ShippingSectionCard|default  app/(shop)/footer/customer-service/politica-de-envio/components/ShippingSectionCard.tsx  
+CategorySection|default      app/(shop)/footer/customer-service/preguntas-frecuentes/components/CategorySection.tsx   
+HeroSection|default          app/(shop)/footer/customer-service/components/HeroSection.tsx                            
+ImportantNotes|default       app/(shop)/footer/customer-service/components/ImportantNotes.tsx                         
+StickyNav|default            app/(shop)/footer/customer-service/components/StickyNav.tsx                              
+SizeTable|default            app/components/zise-guide/SizeTable.tsx                                                  
+CategoryCard|default         app/components/zise-guide/CategoryCard.tsx                                               
+MeasurementTipCard|default   app/components/zise-guide/MeasurementTipCard.tsx                                         
+FAQAccordion|default         app/(shop)/footer/customer-service/preguntas-frecuentes/components/FAQAccordion.tsx      

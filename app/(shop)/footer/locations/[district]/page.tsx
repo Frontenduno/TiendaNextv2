@@ -1,10 +1,10 @@
 // app/(public)/locations/[district]/page.tsx
 import React from "react";
 import { LocationsGrid } from "../components/LocationsGrid";
-import locationsData from "@/data/footer/premises/premises.json";
-import { LocationsDataJson } from "@/interfaces/footer/premises/premises";
+import locationsData from "@/modulos/footer/data/premises/premises.json";
+import { LocationsDataJson } from "@/modulos/footer/interfaces/premises/premises";
 import { notFound } from "next/navigation";
-import { HeroBanner } from "@/components/shared/HeroBanner";
+import { HeroBanner } from "@/shared/ui/HeroBanner";
 
 interface DistrictPageProps {
   params: Promise<{

@@ -1,7 +1,7 @@
 // app/(public)/layout.tsx
-import HeaderPublic from "@/layouts/public/HeaderPublic";
-import FooterPublic from "@/layouts/public/FooterPublic";
-import Breadcrumbs from "@/components/ui/Breadcrumbs";
+import HeaderPublic from "@/shared/ui/layouts/public/HeaderPublic";
+import FooterPublic from "@/shared/ui/layouts/public/FooterPublic";
+import Breadcrumbs from "@/shared/ui/Breadcrumbs";
 
 export default function PublicLayout({
   children,

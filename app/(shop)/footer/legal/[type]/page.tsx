@@ -2,16 +2,16 @@
 
 import { notFound } from "next/navigation";
 import { use } from "react";
-import Accordion from "../components/Accordion";
-import QuickLinks from "../feature/QuickLinks";
-import { HeroBanner } from "@/components/shared/HeroBanner";
+import Accordion from "@/modulos/footer/components/legal/Accordion";
+import QuickLinks from "@/modulos/footer/feature/legal/QuickLinks";
+import { HeroBanner } from "@/shared/ui/HeroBanner";
 
-import legalConfig from "@/data/footer/legal/legal.json";
-import termsData from "@/data/footer/legal/terms.json";
-import privacyData from "@/data/footer/legal/privacy.json";
-import cookiesData from "@/data/footer/legal/cookies.json";
+import legalConfig from "@/modulos/footer/data/legal/legal.json";
+import termsData from "@/modulos/footer/data/legal/terms.json";
+import privacyData from "@/modulos/footer/data/legal/privacy.json";
+import cookiesData from "@/modulos/footer/data/legal/cookies.json";
 
-import type { LegalPageConfig, LegalPageData } from "@/interfaces/footer/legal/legal";
+import type { LegalPageConfig, LegalPageData } from "@/modulos/footer/interfaces/legal/legal";
 
 // Configuración de cada tipo de página legal desde JSON
 const legalPages: Record<string, LegalPageConfig> = legalConfig.pages;

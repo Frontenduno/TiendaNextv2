@@ -1,8 +1,8 @@
 // app/api/auth/login/route.ts
 import { NextRequest, NextResponse } from 'next/server';
-import usersData from '@/data/user.json';
-import { generateToken } from '@/lib/auth';
-import { LoginResponse, ErrorResponse, LoginRequest } from '@/interfaces/auth';
+import usersData from '@/shared/data/user.json';
+import { generateToken } from '@/modulos/autenticacion/lib/auth';
+import { LoginResponse, ErrorResponse, LoginRequest } from '@/modulos/autenticacion/interfaces/auth';
 
 export async function POST(request: NextRequest) {
   try {
@@ -16,7 +16,7 @@ export async function POST(request: NextRequest) {
 
     const usuario = usersData.usuarios.find(
       (u) => u.correo === correo && u.contraseña === contraseña
-    );
+    ) as any;
 
     if (!usuario) {
       const error: ErrorResponse = { error: 'Credenciales incorrectas' };

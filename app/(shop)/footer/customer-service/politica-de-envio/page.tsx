@@ -1,11 +1,11 @@
 "use client";
 
 import { useState, useEffect, useCallback, useMemo } from "react";
-import shippingDataJson from "@/data/footer/customer-service/shipping.json";
-import { ShippingData } from "@/interfaces/footer/customer-service/shipping";
-import { ImportantNotes, StickyNav, TruckIcon } from "../components";
+import shippingDataJson from "@/modulos/footer/data/customer-service/shipping.json";
+import { ShippingData } from "@/modulos/footer/interfaces/customer-service/shipping";
+import { ImportantNotes, StickyNav, TruckIcon } from "@/modulos/footer/components/customer-service";
 import { ShippingSectionCard } from "./components/ShippingSectionCard";
-import { HeroBanner } from "@/components/shared/HeroBanner";
+import { HeroBanner } from "@/shared/ui/HeroBanner";
 
 const shippingData = shippingDataJson as ShippingData;
 

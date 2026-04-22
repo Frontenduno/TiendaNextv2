@@ -3,13 +3,13 @@
 
 import { useParams, useRouter } from 'next/navigation';
 import { useEffect } from 'react';
-import { useAuth } from '@/hooks/useAuth';
-import PersonalDataForm from '../pages/PersonalDataForm';
-import PurchaseHistoryPage from '../pages/PurchaseHistoryPage';
-import FavoritesPage from '../pages/FavoritesPage';
-import OrdersInProgressPage from '../pages/OrdersInProgressPage';
-import LocationsPage from '../pages/LocationsPage';
-import CompaniesPage from '../pages/CompaniesPage';
+import { useAuth } from '@/modulos/autenticacion/hooks/useAuth';
+import PersonalDataForm from '@/modulos/perfil/pages/PersonalDataForm';
+import PurchaseHistoryPage from '@/modulos/perfil/pages/PurchaseHistoryPage';
+import FavoritesPage from '@/modulos/perfil/pages/FavoritesPage';
+import OrdersInProgressPage from '@/modulos/perfil/pages/OrdersInProgressPage';
+import LocationsPage from '@/modulos/perfil/pages/LocationsPage';
+import CompaniesPage from '@/modulos/perfil/pages/CompaniesPage';
 
 const SECTIONS = {
   'datos-personales': {

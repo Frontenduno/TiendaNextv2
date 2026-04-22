@@ -1,9 +1,9 @@
 // app/api/auth/register/route.ts
 import { NextRequest, NextResponse } from 'next/server';
-import usersData from '@/data/user.json';
-import { generateToken } from '@/lib/auth';
-import { Usuario } from '@/interfaces/user';
-import { RegisterResponse, ErrorResponse, RegisterRequest } from '@/interfaces/auth';
+import usersData from '@/shared/data/user.json';
+import { generateToken } from '@/modulos/autenticacion/lib/auth';
+import { Usuario } from '@/modulos/perfil/interfaces/user';
+import { RegisterResponse, ErrorResponse, RegisterRequest } from '@/modulos/autenticacion/interfaces/auth';
 
 export async function POST(request: NextRequest) {
   try {
